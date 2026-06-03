@@ -1,5 +1,8 @@
 # HW4: Image Restoration using PromptIR
 
+**Student ID:** 412540009  
+**Name:** Phung Huu Tai
+
 ## Introduction
 
 This project implements **PromptIR** for all-in-one image restoration, handling both rain and snow degradation with a single model. PromptIR leverages prompt learning within a Transformer-based encoder-decoder architecture to adaptively restore different types of degradation without explicit degradation type information.
