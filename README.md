@@ -73,11 +73,9 @@ python inference.py \
 
 ## Performance Snapshot
 
-| Metric | Value |
-|--------|-------|
-| Val PSNR (Rain) | TBD |
-| Val PSNR (Snow) | TBD |
-| Val PSNR (Avg) | TBD |
+**CodaBench Leaderboard (Rank 62, PSNR: 30.21)**
+
+![Leaderboard](assets/leaderboard.png)
 
 ## References
 
