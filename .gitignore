@@ -1,0 +1,9 @@
+__pycache__/
+checkpoints/
+checkpoints_moe/
+data/
+*.npz
+*.zip
+*.pptx
+*.log
+*.pyc
